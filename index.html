@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>MTS - Mine Terrain Services</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: black;
+            color: #39ff14;
+            font-family: Arial, sans-serif;
+            overflow-x: hidden;
+        }
+
+        header {
+            width: 100%;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #39ff14;
+            box-shadow: 0 0 10px #39ff14;
+            background-color: rgba(0,0,0,0.95);
+        }
+
+        .logo {
+            font-size: 32px;
+            font-weight: bold;
+            text-shadow: 0 0 10px #39ff14;
+        }
+
+        nav a {
+            color: #39ff14;
+            text-decoration: none;
+            margin-left: 20px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            text-shadow: 0 0 10px #39ff14;
+        }
+
+        .hero {
+            min-height: 90vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 40px;
+        }
+
+        .hero h1 {
+            font-size: 100px;
+            text-shadow: 0 0 20px #39ff14;
+        }
+
+        .hero p {
+            font-size: 30px;
+            margin-top: 10px;
+        }
+
+        .tagline {
+            margin-top: 20px;
+            font-size: 22px;
+            opacity: 0.8;
+        }
+
+        .buttons {
+            margin-top: 40px;
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .btn {
+            padding: 15px 30px;
+            border: 2px solid #39ff14;
+            background: transparent;
+            color: #39ff14;
+            font-size: 18px;
+            cursor: pointer;
+            border-radius: 10px;
+            text-decoration: none;
+            transition: 0.3s;
+            box-shadow: 0 0 10px #39ff14;
+        }
+
+        .btn:hover {
+            background-color: #39ff14;
+            color: black;
+            transform: scale(1.05);
+        }
+
+        .stats {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+            padding: 40px;
+        }
+
+        .stat-box {
+            width: 250px;
+            border: 1px solid #39ff14;
+            border-radius: 15px;
+            padding: 30px;
+            text-align: center;
+            box-shadow: 0 0 15px #39ff14;
+        }
+
+        .stat-box h2 {
+            font-size: 40px;
+            margin-bottom: 10px;
+        }
+
+        .services {
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .services h2 {
+            font-size: 50px;
+            margin-bottom: 40px;
+            text-shadow: 0 0 10px #39ff14;
+        }
+
+        .service-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .service-card {
+            border: 1px solid #39ff14;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 0 10px #39ff14;
+            transition: 0.3s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 0 25px #39ff14;
+        }
+
+        footer {
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        .disclaimer {
+            margin-top: 25px;
+            font-size: 12px;
+            opacity: 0.7;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">MTS</div>
+
+    <nav>
+        <a href="#services">Services</a>
+        <a href="#stats">Stats</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+
+    <h1>MTS</h1>
+
+    <p>Mine Terrain Services</p>
+
+    <div class="tagline">
+        Flattening the impossible.
+    </div>
+
+    <div class="buttons">
+
+        <a class="btn"
+           href="https://wa.me/573183147006"
+           target="_blank">
+
+           Contact Us
+
+        </a>
+
+        <a class="btn" href="#services">
+
+            View Services
+
+        </a>
+
+    </div>
+
+</section>
+
+<section class="stats" id="stats">
+
+    <div class="stat-box">
+        <h2>2M+</h2>
+        <p>Blocks Removed</p>
+    </div>
+
+    <div class="stat-box">
+        <h2>50+</h2>
+        <p>Mountains Destroyed</p>
+    </div>
+
+    <div class="stat-box">
+        <h2>99%</h2>
+        <p>Client Survival Rate</p>
+    </div>
+
+</section>
+
+<section class="services" id="services">
+
+    <h2>OUR SERVICES</h2>
+
+    <div class="service-grid">
+
+        <div class="service-card">
+            <h3>Mountain Removal</h3>
+            <br>
+            <p>Complete destruction of mountains for mega builds.</p>
+        </div>
+
+        <div class="service-card">
+            <h3>Terrain Flattening</h3>
+            <br>
+            <p>Perfectly flat terrain for cities and farms.</p>
+        </div>
+
+        <div class="service-card">
+            <h3>Mega Excavation</h3>
+            <br>
+            <p>Large underground excavation projects.</p>
+        </div>
+
+        <div class="service-card">
+            <h3>Emergency Digging</h3>
+            <br>
+            <p>Need a mountain gone FAST? We got you.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<footer id="contact">
+
+    <h2>CONTACT MTS</h2>
+
+    <br><br>
+
+    <a class="btn"
+       href="https://wa.me/573183147006"
+       target="_blank">
+
+       Open WhatsApp
+
+    </a>
+
+    <div class="disclaimer">
+        MTS is not responsible for lost tools, creeper incidents,
+        lava accidents, missing villagers, emotional damage,
+        or sudden mountain disappearance.
+    </div>
+
+</footer>
+
+</body>
+</html>
